@@ -1,0 +1,32 @@
+.menu{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+    gap: 10px;
+    background:rgba(245, 245, 245, 0.782);
+    padding: 5px;
+    margin-top: 15px;
+    
+    
+
+    .menu-item{
+        width: 150px;
+        padding: 5px;
+        
+
+
+        .menu-link{
+            text-decoration: none;
+            color: rgb(36, 36, 36);
+               font-size: 15px;
+               transition: all linear 200ms;
+            &:hover{
+                font-size: 20px;
+            }
+        }
+        
+    }
+
+
+}

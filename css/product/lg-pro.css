@@ -1,0 +1,70 @@
+.products {
+    width: 100%;
+
+    display: flex;
+    flex-flow: row wrap;
+    margin-top: 50px;
+    gap: 20px;
+    justify-content: center;
+
+
+    .procard {
+        width: 25%;
+        height: auto;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: center;
+
+        gap: 10px;
+        padding: 10px;
+        border: 1px rgba(222, 218, 218, 0.932) solid;
+        border-radius: 5px;
+
+
+        h4 {
+            text-align: center;
+            color: rgba(0, 0, 0, 0.922);
+            font-weight: bolder;
+            font-size: 19px;
+        }
+
+        a {
+            text-align: center;
+            display: block;
+            width: 90%;
+            height: 30px;
+            text-decoration: none;
+            color: rgba(0, 0, 0, 0.922);
+            padding: 5px;
+            background: rgb(230, 228, 227);
+            position: relative;
+            overflow: hidden;
+            border-radius: 5px;
+            margin-left: 10px;
+            
+
+            &:hover .cover{
+                top: 0;
+            }
+
+            .cover {
+                background: #0000004f;
+                width: 100%;
+                height: inherit;
+                position: absolute;
+                border-radius: 5px;
+                top: -30px;
+                left: 0;
+                transition: linear 250ms all;
+            }
+        }
+
+
+        p {
+            text-align: center;
+            font-size: 15px;
+        }
+
+
+    }
+}

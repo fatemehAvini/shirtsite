@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>shirt store</title>
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <div class="header">
+      <img src="./image/logo.png" alt="">
+    </div>
+
+    <div class="container">
+      <div class="menu">
+      <div class="menu-item"><a href="" class="menu-link">home</a></div>
+      <div class="menu-item"><a href="" class="menu-link">brands</a></div>
+      <div class="menu-item"><a href="" class="menu-link">sale</a></div>
+      <div class="menu-item"><a href="" class="menu-link">accessory</a></div>
+      <div class="menu-item"><a href="" class="menu-link">new in</a></div>
+      <div class="menu-item"><a href="" class="menu-link">smart wear</a></div>
+    </div>
+<div class="swiper-desktop">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="./image/swiper1.png" alt=""></div>
+        <div class="swiper-slide"><img src="./image/swiper2.png" alt=""></div>
+        <div class="swiper-slide"><img src="./image/swiper3.png" alt=""></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    </div>
+
+    <div class="swiper-mobile">
+      <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="./image/swiper11.png" alt=""></div>
+        <div class="swiper-slide"><img src="./image/swiper22.png" alt=""></div>
+        <div class="swiper-slide"><img src="./image/swiper33.png" alt=""></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    </div>
+    </div>
+</div>
+    <div class="products">
+      <div class="procard">
+        <img src="./image/products/pro1.jpg" alt="">
+        <h4>hard not to look</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro2.jpg" alt="">
+        <h4>live in balance</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro3.jpg" alt="">
+        <h4>it will be alright</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro4.jpg" alt="">
+        <h4>chinese</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro5.jpg" alt="">
+        <h4>another</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro6.jpg" alt="">
+        <h4>vamtac</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro7.jpg" alt="">
+        <h4>another cotton</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro8.jpg" alt="">
+        <h4>more espersso</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro9.jpg" alt="">
+        <h4>matcha morning</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro5.jpg" alt="">
+        <h4>another</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro1.jpg" alt="">
+        <h4>hard not to look</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+      <div class="procard">
+         <img src="./image/products/pro3.jpg" alt="">
+        <h4>it will be alright</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, et!</p>
+        <a href="">Buy
+          <div class="cover"></div>
+        </a>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+   
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="module" src="/src/main.js"></script>
+
+
+ <!-- initialize -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        dynamicBullets: true,
+      },
+    });
+  </script>
+</body>
+
+
+</html>
